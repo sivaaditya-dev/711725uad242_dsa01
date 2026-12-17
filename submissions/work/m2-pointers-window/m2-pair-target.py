@@ -11,6 +11,6 @@ def pair_with_target_sum(nums, target):
     return [-1, -1]
 
 
-print(pair_with_target_sum([1, 2, 3, 4, 6], 6))   # Output: [1, 3]  (2 + 4 = 6)
-print(pair_with_target_sum([2, 5, 9, 11], 11))    # Output: [0, 2]  (2 + 9 = 11)
-print(pair_with_target_sum([1, 2, 3], 10))        # Output: [-1, -1]
+print(pair_with_target_sum([1, 2, 3, 4, 6], 6))
+print(pair_with_target_sum([2, 5, 9, 11], 11))
+print(pair_with_target_sum([1, 2, 3], 10))
